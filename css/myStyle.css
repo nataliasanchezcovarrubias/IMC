@@ -1,0 +1,9 @@
+#imagenCategoria{
+    width: 200px; 
+    display: none;
+}
+
+body{
+    background-image: url('../images/consultorio.jpg');
+    background-size: cover;
+}
